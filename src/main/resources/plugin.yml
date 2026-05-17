@@ -1,0 +1,21 @@
+name: CombatLog
+version: 1.0.0
+main: dev.combatlog.CombatLogPlugin
+api-version: '1.21'
+folia-supported: true
+description: Combat log system with 20s timer, action bar display, and disconnect punishment.
+author: CombatLog
+
+commands:
+  combatlog:
+    description: Combat log admin commands
+    usage: /combatlog reload
+    permission: combatlog.admin
+
+permissions:
+  combatlog.admin:
+    description: Access to admin commands
+    default: op
+  combatlog.bypass:
+    description: Bypass combat tagging
+    default: false

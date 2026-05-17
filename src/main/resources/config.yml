@@ -1,0 +1,27 @@
+# CombatLog Configuration
+
+# Duration of combat tag in seconds
+combat-duration: 20
+
+# Messages (supports & color codes and {player} placeholder)
+messages:
+  tagged: "&cYou are now in combat! You have &e{seconds} seconds &cbefore you are safe."
+  untagged: "&aYou are no longer in combat. You are safe!"
+  tagged-by: "&cYou entered combat with &e{player}&c!"
+  logout-kill: "&cYou were killed for logging out during combat!"
+
+  # Action bar messages (shown every second while in combat)
+  # {seconds} = seconds remaining
+  actionbar-combat: "&c⚔ Combat: &e{seconds}s &cremaining"
+
+  # Shown to players on the server when someone combat-logs
+  combatlog-broadcast: "&e{player} &ctried to combat log and was killed!"
+
+# Whether to broadcast when someone combat-logs
+broadcast-on-combatlog: true
+
+# Whether to play a sound when tagged into combat
+play-sound-on-tag: true
+
+# Whether to play a sound when leaving combat
+play-sound-on-untag: true
